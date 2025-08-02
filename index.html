@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fictional Store - Product Listings</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background-color: #f4f4f4;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .product-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .product {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-content {
+      padding: 1rem;
+      flex: 1;
+    }
+
+    .product h2 {
+      font-size: 1.1rem;
+      margin: 0 0 0.5rem;
+    }
+
+    .product p.description {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 0.5rem;
+    }
+
+    .product .price {
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 1rem;
+    }
+
+    .product .add-to-cart {
+      background-color: #28a745;
+      color: white;
+      padding: 0.6rem;
+      border: none;
+      width: 100%;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .product .add-to-cart:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    .sold-out-msg {
+      color: #e74c3c;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Our Featured Products</h1>
+
+  <section class="product-list">
+
+    <article class="product">
+      <figure>
+        <img src="https://i.postimg.cc/xTTx7wNv/71ede-Kp-YPp-L.jpg" alt="EcoLeaf Bamboo Toothbrush">
+      </figure>
+      <div class="product-content">
+        <h2>EcoLeaf Bamboo Toothbrush</h2>
+        <p class="description">Eco-friendly toothbrush made from 100% biodegradable bamboo.</p>
+        <p class="price">$4.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <figure>
+        <img src="https://i.postimg.cc/vTMYbYwH/IMG-20250722-170137.jpg" alt="SolarGlow Camping Lantern">
+      </figure>
+      <div class="product-content">
+        <h2>SolarGlow Camping Lantern</h2>
+        <p class="description">Rechargeable, solar-powered lantern ideal for outdoor adventures.</p>
+        <p class="price">$19.95</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <figure>
+        <img src="https://i.postimg.cc/c4xxzLcF/1-bf94ef1d-80c6-424d-a28c-35ca41a0a930.jpg" alt="LunarBrew Coffee Beans">
+      </figure>
+      <div class="product-content">
+        <h2>LunarBrew Coffee Beans</h2>
+        <p class="description">Arabica beans roasted under a full moon for a cosmic taste.</p>
+        <p class="price">$12.99</p>
+        <p class="sold-out-msg" aria-live="polite">Sold Out</p>
+        <button class="add-to-cart" disabled aria-disabled="true">Sold Out</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <figure>
+        <img src="https://i.postimg.cc/fWjW59Y3/31-XOM2-Ln4j-L-UF1000-1000-QL80.jpg" alt="PixelNest Phone Holder">
+      </figure>
+      <div class="product-content">
+        <h2>PixelNest Phone Holder</h2>
+        <p class="description">A minimalist phone stand for desks, with adjustable angles.</p>
+        <p class="price">$8.50</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </article>
+
+    <article class="product">
+      <figure>
+        <img src="https://i.postimg.cc/T19RPzTj/40.png" alt="AquaFlask Water Bottle">
+      </figure>
+      <div class="product-content">
+        <h2>AquaFlask Water Bottle</h2>
+        <p class="description">Insulated, stainless steel water bottle keeps drinks hot or cold.</p>
+        <p class="price">$17.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </article>
+
+  </section>
+
+</body>
+</html>
